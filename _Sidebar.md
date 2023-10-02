@@ -1,3 +1,6 @@
+<style>
+.header-anchor { text-decoration: none; }
+</style>
 # General Features
 - [Home](https://github.com/Fulminazzo/BearCommands/wiki)
 - [How to start a plugin](https://github.com/Fulminazzo/BearCommands/wiki/How-to-Start-a-Plugin)
