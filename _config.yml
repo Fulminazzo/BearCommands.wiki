@@ -1,0 +1,3 @@
+# To remove headers from becoming anchors
+markdown: kramdown
+auto_ids: false
