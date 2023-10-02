@@ -1,5 +1,5 @@
 # Basics
-- [Home]
+- [Home](https://github.com/Fulminazzo/BearCommands/wiki)
 - [How to start a plugin](https://github.com/Fulminazzo/BearCommands/wiki/start-plugin)
 - [Work with Configuration Files](https://github.com/Fulminazzo/BearCommands/wiki/configuration-files)
 - [Work with Enums](https://github.com/Fulminazzo/BearCommands/wiki/enums)
