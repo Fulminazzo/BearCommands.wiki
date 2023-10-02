@@ -27,11 +27,11 @@ because all removed content will be replaced.
 To avoid this, you will have to edit the **loadConfig** method:
 ```java
 /* ... */
-        @Override
-        public void loadConfig() throws Exception {
-                loadGeneral("config.yml", false); // Set to false to disable checking and auto-correction.
-                reloadConfig(); // Only required if on Bukkit.
-        }
+    @Override
+    public void loadConfig() throws Exception {
+        loadGeneral("config.yml", false); // Set to false to disable checking and auto-correction.
+        reloadConfig(); // Only required if on Bukkit.
+    }
 /* ... */
 ```
 The loaded config might be accessed using the **getConfiguration** method, which returns a **Configuration** type object for every platform.
