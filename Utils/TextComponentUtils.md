@@ -1,4 +1,3 @@
-# TextComponentUtils
 Since Minecraft 1.16, creating **TextComponent** **HoverEvents** has become **easier**, but at the same time **incompatible** with **previous versions**.
 **TextComponentUtils** aims to correct this, by providing a simple function to create an **HoverEvent** to **display a message** to the players:
 ```java

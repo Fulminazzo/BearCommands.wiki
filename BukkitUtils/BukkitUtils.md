@@ -1,4 +1,3 @@
-# BukkitUtils
 **BukkitUtils** is a series of functions to work with plugins.
 The most important ones are:
 - ```isPluginEnabled()```: returns true or false if the plugin is enabled or not. 

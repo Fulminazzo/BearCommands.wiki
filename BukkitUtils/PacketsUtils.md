@@ -1,4 +1,3 @@
-# PacketsUtils
 **PacketsUtils** is a group of functions to **send packets** to the player using NMS.
 Many of these should not worry you, and you should only focus on the **sendPacket** function.
 However, they might be helpful, so we will explain every one of them:

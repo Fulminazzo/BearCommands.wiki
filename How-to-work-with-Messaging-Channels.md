@@ -1,4 +1,3 @@
-# How to work with Messaging Channel
 If you have been working with **Bukkit** and **BungeeCord/Velocity** for a while, you will surely have encountered the term **Plugin Messaging Channel**.
 If you want to know more about this technology and a little bit of history, I will link you to [Spigot article](https://www.spigotmc.org/wiki/bukkit-bungee-plugin-messaging-channel/)
 on how **Bukkit** and **BungeeCord** implement this, but in synthesis the **Messaging Channels** are a way with which a **Proxy servers** and a **Bukkit servers** **communicate** with **each other**.
@@ -27,7 +26,7 @@ Do keep in mind that **channel must be equal among platforms**, meaning that if 
 Now that we have our **custom channel** ready, we can start talking!
 <br>
 Before doing that though, we have to **tell the server** that we are going to communicate **using it**.
-Assuming you have followed the [How to start a plugin guide](https://github.com/Fulminazzo/BearCommands/wiki/start-plugin)
+Assuming you have followed the [How to start a plugin guide](https://github.com/Fulminazzo/BearCommands/wiki/How-to-Start-a-Plugin)
 and that your plugin main class is an instance of [IBearPlugin](https://github.com/Fulminazzo/BearCommands/blob/master/src/main/java/it/angrybear/Interfaces/IBearPlugin.java),
 you can use ```addMessagingChannel()```:
 ```java
@@ -41,7 +40,7 @@ All you have to do, is invoke ```sendPluginMessage()``` with the right parameter
 public static void sendPluginMessage(IBearPlugin<?> plugin, PlayerWrapper receiver, MessagingChannel channel, Object... data);
 ```
 A couple of notes before we continue:
-- **PlayerWrapper** is the same class we saw in [Work with Custom Players](https://github.com/Fulminazzo/BearCommands/wiki/custom-players#what-is-a-playerwrapper);
+- **PlayerWrapper** is the same class we saw in [Work with Custom Players](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Custom-Players#what-is-a-playerwrapper);
 - ```MessagingChannel channel``` should be the same channel created in [Getting Started](#getting-started-messagingchannel);
 - ```Object... data``` can be any data you decide.
 <br>
@@ -83,7 +82,7 @@ There are only two things to keep in mind:
   - ```PlayerWrapper player``` as the player sending the message (**the sender**);
   - ```DataInputStream inputStream``` as the **data** sent.
 <br>
-As you might immagine, using this kind of system allows to **easier interactions** among platforms while using the messaging channels.
+As you might imagine, using this kind of system allows for **easier interactions** among platforms while using the messaging channels.
 
 ## Receiving Messages: BungeeCord
 Now that we have seen how to send messages and how to prepare commands, it is time to **listen** to them.

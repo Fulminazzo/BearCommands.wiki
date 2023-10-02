@@ -1,4 +1,3 @@
-# TimeUtils
 Many times, while working with **commands** and **timers**, it will happen that you may want to **display** the **remaining time** for a certain task.
 While this can be trivial, it can also get really **repetitive** and **annoying**, especially if working on different projects at once.
 <br>

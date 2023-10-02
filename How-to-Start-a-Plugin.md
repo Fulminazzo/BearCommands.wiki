@@ -1,4 +1,3 @@
-# How to start a plugin
 **Welcome to BearCommands Wiki!**
 <br>
 In here you will find any information regarding the plugin features and how to use them.
@@ -57,7 +56,7 @@ public class TestPlugin extends BearPlugin<BearPlayer, BearPlayer> {
 
 ```
 As you can see, this class requires **two classes** that extend the **BearPlayer** class.
-We will look into [CustomPlayers](https://github.com/Fulminazzo/BearCommands/wiki/custom-players) later in this Wiki, for now you do not have to worry about it.
+We will look into [CustomPlayers](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Custom-Players) later in this Wiki, for now you do not have to worry about it.
 In fact, you can even skip entirely the **BearPlayer** part by using the **SimpleBearPlugin** class:
 ```java
 package it.fulminazzo.testplugin;
@@ -80,7 +79,7 @@ public class TestPluginBungeeCord extends BungeeBearPlugin<BungeeBearPlayer> {
 }
 ```
 All you have to do in order to start working with the BearCommands library is to extend the **BungeeBearPlugin** class and pass a class that extends the **BungeeBearPlayer** class.
-We will look into [CustomPlayers](https://github.com/Fulminazzo/BearCommands/wiki/custom-players) later in this Wiki, for now you do not have to worry about it.
+We will look into [CustomPlayers](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Custom-Players) later in this Wiki, for now you do not have to worry about it.
 There is also a shorter version if you want to neglect the player part:
 ```java
 package it.fulminazzo.testplugin;
@@ -135,7 +134,7 @@ As you might tell, this is not very different from creating a normal Velocity pl
 However, in order to make BearCommands "universal" across platforms, you are required to provide a **getName** and a **getVersion** methods (which are provided by default in the 
 [Bukkit](#create-the-main-class-of-the-plugin-bukkit) and [BungeeCord](#create-the-main-class-of-the-plugin-bungeecord) counterparts).
 Also, you are required to pass a class that extends the **VelocityBearPlayer** class.
-We will look into [CustomPlayers](https://github.com/Fulminazzo/BearCommands/wiki/custom-players) later in this Wiki, for now you do not have to worry about it.
+We will look into [CustomPlayers](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Custom-Players) later in this Wiki, for now you do not have to worry about it.
 Here is the implementation with the simpler **VelocitySimpleBearPlugin** class, which does not require the player part at all:
 ```java
 package it.fulminazzo.testplugin;
@@ -176,9 +175,9 @@ public class TestPluginVelocity extends VelocitySimpleBearPlugin {
 
 ## Working with the BearPlugin classes
 The **BearPlugin** classes offer a lot of **features** such as 
-[automatic configurations loading](https://github.com/Fulminazzo/BearCommands/wiki/configuration-files), 
-[custom players handling](https://github.com/Fulminazzo/BearCommands/wiki/custom-players),
-[messaging channels handling](https://github.com/Fulminazzo/BearCommands/wiki/messaging-channels) and more.
+[automatic configurations loading](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Configuration-Files), 
+[custom players handling](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Custom-Players),
+[messaging channels handling](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Messaging-Channels) and more.
 Although many of these are **automatically handled**, you might want to **edit** or **work** on some methods, or maybe **add** functioning on various events.
 According to what you are looking to achieve, you can simply **override** some methods.
 We will use the [Bukkit](#create-the-main-class-of-the-plugin-bukkit) implementation as an example, but note that this **will work across all the platforms**:

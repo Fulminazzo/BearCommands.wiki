@@ -1,4 +1,3 @@
-# Timers
 **BearCommands** offers a new improved and cross-platform way to work with **delayed tasks**: **timers**.
 In this section we will look on how to work with them and how to use parameters.
 

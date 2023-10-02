@@ -1,13 +1,13 @@
 # General Features
 - [Home](https://github.com/Fulminazzo/BearCommands/wiki)
-- [How to start a plugin](https://github.com/Fulminazzo/BearCommands/wiki/start-plugin)
-- [Work with Configuration Files](https://github.com/Fulminazzo/BearCommands/wiki/configuration-files)
-- [Work with Enums](https://github.com/Fulminazzo/BearCommands/wiki/enums)
-- [Work with Commands](https://github.com/Fulminazzo/BearCommands/wiki/commands)
-- [Work with Custom Players](https://github.com/Fulminazzo/BearCommands/wiki/custom-players)
-- [Work with Messaging Channels](https://github.com/Fulminazzo/BearCommands/wiki/messaging-channels)
-- [Creating custom SavableObjects](https://github.com/Fulminazzo/BearCommands/wiki/savable-objects)
-- [Timers](https://github.com/Fulminazzo/BearCommands/wiki/timers)
+- [How to start a plugin](https://github.com/Fulminazzo/BearCommands/wiki/How-to-Start-a-Plugin)
+- [Work with Configuration Files](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Configuration-Files)
+- [Work with Enums](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Enums)
+- [Work with Commands](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Commands)
+- [Work with Custom Players](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Custom-Players)
+- [Work with Messaging Channels](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Messaging-Channels)
+- [Creating custom SavableObjects](https://github.com/Fulminazzo/BearCommands/wiki/Creating-custom-SavableObjects)
+- [Timers](https://github.com/Fulminazzo/BearCommands/wiki/Timers)
 - **General Utils**
   - [HexUtils](https://github.com/Fulminazzo/BearCommands/wiki/hexutils)
   - [FileUtils](https://github.com/Fulminazzo/BearCommands/wiki/fileutils)
@@ -22,7 +22,7 @@
   - [VersionsUtils](https://github.com/Fulminazzo/BearCommands/wiki/versionsutils)
 
 ### Bukkit Features
-- [Placeholders](https://github.com/Fulminazzo/BearCommands/wiki/placeholders)
+- [Placeholders](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Placeholders)
 - **Bukkit Utils**
   - [ActionbarUtils](https://github.com/Fulminazzo/BearCommands/wiki/actionbarutils)
   - [BukkitUtils](https://github.com/Fulminazzo/BearCommands/wiki/bukkitutils)

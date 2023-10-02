@@ -1,4 +1,3 @@
-# Creating custom SavableObjects
 When working on larger projects and on various variables, it becomes a **necessity** to **save** some **data** in **YAML files**.
 Think about a clan plugin, that has to create a YAML file for each clan created, holding the name, the members, the leader and more.
 <br>
@@ -77,7 +76,7 @@ public abstract class YamlObject<O> {
 **BearCommands** offers several **predefined YamlObjects**, but more can be created:
 - **UUIDYamlObject**;
 - **DateYamlObject**;
-- **BearPlayerYamlObject** (works for every [BearPlayer](https://github.com/Fulminazzo/BearCommands/wiki/custom-players#bearplayer) implementation);
+- **BearPlayerYamlObject** (works for every [BearPlayer](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Custom-Players#bearplayer) implementation);
 - **MapYamlObject**;
 - **CollectionYamlObject**;
 - **EnumYamlObject**.

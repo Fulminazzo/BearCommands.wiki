@@ -1,4 +1,3 @@
-# How to work with Enums
 **Welcome to BearCommands Wiki!**
 <br>
 In this section we will look into working with the **Custom Enums** provided by the plugin.
@@ -44,7 +43,7 @@ If you want to access them, all you have to do is get the static variable and ca
 /* ... */
 ```
 NOTE: the ```getItemStack()``` and ```getMaterial()``` methods are only available on **Bukkit** platforms, while ```getColorCodes()``` is **not** available on **Velocity**.
-Also, ```getItemStack()``` will only work if the section at the given path matches certain criteria. Check [Savable Objects](https://github.com/Fulminazzo/BearCommands/wiki/savable-objects) for more.
+Also, ```getItemStack()``` will only work if the section at the given path matches certain criteria. Check [Savable Objects](https://github.com/Fulminazzo/BearCommands/wiki/Creating-custom-SavableObjects) for more.
 
 ## BearLoggingMessage
 **BearLoggingMessage** is a simple way to display log messages on console when required (**info**, **warnings** or **errors**).
@@ -80,7 +79,7 @@ public class TestPlugin extends SimpleBearPlugin {
     }
 }
 ```
-**NOTE**: the [IBearPlugin](https://github.com/Fulminazzo/BearCommands/wiki/start-plugin#create-the-main-class-of-the-plugin)
+**NOTE**: the [IBearPlugin](https://github.com/Fulminazzo/BearCommands/wiki/How-to-Start-a-Plugin#create-the-main-class-of-the-plugin)
 interface offers to all its subclasses the methods ```logInfo()```, ```logWarning()``` and ```logError()``` that support as parameters both a **String** or a **BearLoggingMessage** with its **replacements**.
 Basically, the two logInfo codes are equivalent.
 

@@ -1,8 +1,7 @@
-# How to work with Configuration Files
 **Welcome to BearCommands Wiki!**
 <br>
 In this section we will look into working with default **Configuration Files**, like [config.yml](#the-configyml) and [messages.yml](#the-messagesyml), as well as [custom ones](#custom-configuration-files).
-I will be assuming that you followed the [how to start guide](https://github.com/Fulminazzo/BearCommands/wiki/start-plugin) and that your plugin Main Class extends 
+I will be assuming that you followed the [how to start guide](https://github.com/Fulminazzo/BearCommands/wiki/How-to-Start-a-Plugin) and that your plugin Main Class extends 
 an instance of [IBearPlugin](https://github.com/Fulminazzo/BearCommands/blob/master/src/main/java/it/angrybear/Interfaces/IBearPlugin.java).
 
 | Contents                                                                                                |

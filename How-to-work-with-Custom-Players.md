@@ -1,4 +1,3 @@
-# How to work with Custom Players
 **Welcome to BearCommands Wiki!**
 <br>
 Many times you might have the need to **save** certain **information** for every **player**.
@@ -61,7 +60,7 @@ Its primary use is to retrieve the real object in the **createNew** method, but 
 ```sendMessage(String message)```, ```getName()```, ```getUniqueId()``` and ```getPing()```.
 <br>
 <br>
-Since **ABearPlayer**, the parent for every **BearPlayer** implementation, extends [Savable](https://github.com/Fulminazzo/BearCommands/wiki/savable-objects),
+Since **ABearPlayer**, the parent for every **BearPlayer** implementation, extends [Savable](https://github.com/Fulminazzo/BearCommands/wiki/Creating-custom-SavableObjects),
 the plugin will **automatically load** and **dump** fields from the YAML file.
 
 ## BearPlayersManager
@@ -104,7 +103,7 @@ public class TestPlugin extends BearPlugin<TestPlayer, BearPlayer> {
 }
 ```
 A couple of notes before we finish off:
-- extending the [SimpleBearPlugin](https://github.com/Fulminazzo/BearCommands/wiki/start-plugin#create-the-main-class-of-the-plugin-bukkit)
+- extending the [SimpleBearPlugin](https://github.com/Fulminazzo/BearCommands/wiki/How-to-Start-a-Plugin#create-the-main-class-of-the-plugin-bukkit)
 class will not be enough anymore; instead, you will have to specify the type of your new CustomPlayer using the default **BearPlugin** class;
 - it is important to specify before the ```super.onEnable()``` call which manager you are using and what CustomPlayer class.
 <br>
@@ -118,11 +117,11 @@ If you are working with **Bukkit**, there are some additions that you can work w
 
 ### OfflineBearPlayer
 First, you might have noticed that while 
-[BungeeBearPlugin](https://github.com/Fulminazzo/BearCommands/wiki/start-plugin#create-the-main-class-of-the-plugin-bungeecord)
+[BungeeBearPlugin](https://github.com/Fulminazzo/BearCommands/wiki/How-to-Start-a-Plugin#create-the-main-class-of-the-plugin-bungeecord)
 and
-[VelocityBearPlugin](https://github.com/Fulminazzo/BearCommands/wiki/start-plugin#create-the-main-class-of-the-plugin-velocity)
+[VelocityBearPlugin](https://github.com/Fulminazzo/BearCommands/wiki/How-to-Start-a-Plugin#create-the-main-class-of-the-plugin-velocity)
 only require one type of **BearPlayer**, 
-[BearPlugin](https://github.com/Fulminazzo/BearCommands/wiki/start-plugin#create-the-main-class-of-the-plugin-bukkit)
+[BearPlugin](https://github.com/Fulminazzo/BearCommands/wiki/How-to-Start-a-Plugin#create-the-main-class-of-the-plugin-bukkit)
 requires two.
 This is because, since you are working with **Bukkit**, you also have access to **player data** while they are **offline**.
 **BearCommands** tries to replicate this behaviour by offering another manager: **OfflineBearPlayersManager**.

@@ -1,4 +1,3 @@
-# BukkitTextComponentUtils
 **BukkitTextComponentUtils** directly inherits from [TextComponentUtils](https://github.com/Fulminazzo/BearCommands/wiki/textcomponentutils)
 all its functions and adds some only compatible with Bukkit.
 Specifically, this utility class allows to **use ItemStacks** with **TextComponents**.

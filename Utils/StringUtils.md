@@ -1,4 +1,3 @@
-# StringUtils
 StringUtils are a series of general functions thought to be used to manipulate strings.
 While some use [HexUtils](https://github.com/Fulminazzo/BearCommands/wiki/hexutils),
 the majority of these methods are not correlated to anything in particular.

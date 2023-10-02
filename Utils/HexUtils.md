@@ -1,4 +1,3 @@
-# HexUtils
 **Minecraft 1.16** introduced a whole new way to use with **colors**: **HEX codes**.
 Thanks to this update, we are now able to use **16.8 million colors** in our plugin messages, making them more user-friendly and colorful.
 <br>

@@ -1,4 +1,3 @@
-# TitleUtils
 **TitleUtils** is a general utility class created to **send titles** and **subtitles** across platforms.
 At the time of writing this guide, **Bukkit**, **BungeeCord** and **Velocity** support titles, 
 therefore **BearCommands** provides this series of **functions** to help **unify** the **sending** of one **title** **across platforms** and **versions** (from 1.8 to the latest Minecraft version).

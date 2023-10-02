@@ -1,4 +1,3 @@
-# ServerUtils
 **ServerUtils** is a utility class offering a pletora of **cross-platform** and **cross-compatible** among versions **functions**.
 Many of these functions are being **used** by **BearCommands** itself to accomplish its goal of **platform independence**, but they might be helpful for the end user.
 <br>

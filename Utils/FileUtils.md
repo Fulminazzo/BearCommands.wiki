@@ -1,4 +1,3 @@
-# FileUtils
 While coding projects, you will be many times **working** with **files** for **creating, modifying** and **deleting** them.
 **BearCommands** offers a utility class to easily accomplish these goals: **FileUtils**.
 <br>

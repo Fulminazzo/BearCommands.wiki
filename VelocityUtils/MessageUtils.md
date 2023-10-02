@@ -1,4 +1,3 @@
-# MessageUtils
 **MessageUtils** is a simple utility created to help users who are not familiar with **Velocity** TextComponents system.
 <br>
 You might have noticed that calling, for example, ```sendMessage(String string)``` on a **CommandSource** will throw in a **Deprecation** warning.

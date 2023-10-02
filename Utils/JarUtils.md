@@ -1,4 +1,3 @@
-# JarUtils
 **JarUtils** is a group of function created to easily work with **jar files** and their **contents**.
 Sometimes it can be useful to access the contents of a jar file, whether it is a **class** or a **resource**,
 for example to get the default instance of a config.yml file.

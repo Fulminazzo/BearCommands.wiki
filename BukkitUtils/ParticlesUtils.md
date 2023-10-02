@@ -1,4 +1,3 @@
-# ParticlesUtils
 **ParticlesUtils** is a utility class that allows to **work** with **particles** **regardless of the version** you are on.
 It was created to fight the inconsistencies between versions **prior 1.13** and **post 1.13**.
 ```java

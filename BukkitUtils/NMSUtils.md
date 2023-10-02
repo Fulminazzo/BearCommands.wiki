@@ -1,4 +1,3 @@
-# NMSUtils
 NMSUtils is a utility class containing several functions to help work with the Minecraft and CraftBukkit source codes.
 Most of the time you will not be using this class, as it is already used by many other utilities discussed in this plugin
 ([actionbars](https://github.com/Fulminazzo/BearCommands/wiki/actionbarutils),

@@ -1,4 +1,3 @@
-# VersionsUtils
 **VersionsUtils** are a series of functions used to check which **Minecraft version** your plugin is being **run** on.
 Among the most common functions like ```is1_20()```, ```is1_15()```, ```is1_8()``` etc... it exists a simplified one that will accept a number as version:
 ```java

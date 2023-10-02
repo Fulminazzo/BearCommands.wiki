@@ -1,8 +1,7 @@
-# SerializeUtils
 SerializeUtils are an advanced series of function created to serialize and deserialize objects in Java.
-While, thanks to [savable objects](https://github.com/Fulminazzo/BearCommands/wiki/savableobjects),
+While, thanks to [savable objects](https://github.com/Fulminazzo/BearCommands/wiki/Creating-custom-SavableObjects),
 BearCommands accomplishes to automate all the conversion and saving of objects, it might always be helpful to keep this utility class in mind,
-especially for creating [YamlPairs](https://github.com/Fulminazzo/BearCommands/wiki/savableobjects#yamlpairs)
+especially for creating [YamlPairs](https://github.com/Fulminazzo/BearCommands/wiki/Creating-custom-SavableObjects#yamlpairs)
 rapidly.
 <br>
 Here is a list of all the available functions, detailed and explained with every parameter:

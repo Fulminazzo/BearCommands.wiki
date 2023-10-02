@@ -1,4 +1,3 @@
-# How to work with Commands
 **Welcome to BearCommands Wiki!**
 <br>
 **BearCommands** offers a new way to work with **Commands** and **SubCommands** that helps to maintain and keep organized your code.

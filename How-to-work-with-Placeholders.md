@@ -1,4 +1,3 @@
-# How to work with Placeholders
 **Welcome to BearCommands Wiki!**
 <br>
 Before we begin, this section will only work with the **Bukkit** part of the plugin and with the plugin [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
@@ -58,8 +57,8 @@ That's it!
 
 ## Implement Placeholders
 Now that we have covered the [Placeholder class](#placeholder) we can check how to use them in our plugin.
-We are assuming that you followed the [How to start a plugin](https://github.com/Fulminazzo/BearCommands/wiki/start-plugin) guide
-and you are working with a plugin main class that extends [BearPlugin](https://github.com/Fulminazzo/BearCommands/wiki/start-plugin#create-the-main-class-of-the-plugin-bukkit).
+We are assuming that you followed the [How to start a plugin](https://github.com/Fulminazzo/BearCommands/wiki/How-to-Start-a-Plugin) guide
+and you are working with a plugin main class that extends [BearPlugin](https://github.com/Fulminazzo/BearCommands/wiki/How-to-Start-a-Plugin#create-the-main-class-of-the-plugin-bukkit).
 <br>
 You can simply add your newly created placeholders using the ```addPlaceholder()``` method:
 ```java
