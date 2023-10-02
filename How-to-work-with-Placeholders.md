@@ -21,13 +21,13 @@ Let's go through the parameters:
 - ```String identifier```: the current identifier of the placeholder;
 - ```Function<Player, String> value```: the value to return when the placeholder is called;
 - ```BiFunction<Player, String, String> subPlaceholdersHandler```: the subplaceholders that the main one supports.
-<br>
+
 As you might tell, these parameters are not really user-friendly, but they can be **simplified**.
 <br>
 In particular:
 - ```Function<Player, String> value``` can be replaced with ```String value``` if the value is constant, known or external to the player;
 - ```BiFunction<Player, String, String> subPlaceholdersHandler``` can be replaced with an array of Placeholder that will automatically be handled.
-<br>
+
 Keeping these changes in mind, some of the constructors are:
 ```java
 public Placeholder(String identifier, String value, Placeholder... subPlaceholders);

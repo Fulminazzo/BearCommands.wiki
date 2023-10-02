@@ -43,7 +43,7 @@ A couple of notes before we continue:
 - **PlayerWrapper** is the same class we saw in [Work with Custom Players](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Custom-Players#what-is-a-playerwrapper);
 - ```MessagingChannel channel``` should be the same channel created in [Getting Started](#getting-started-messagingchannel);
 - ```Object... data``` can be any data you decide.
-<br>
+
 
 ## That's great and all, but what should I send? MessagingCommands
 **BearCommands** uses a custom object to **handle** any **message** received from a messaging channel: [MessagingCommand](https://github.com/Fulminazzo/BearCommands/blob/master/src/main/java/it/angrybear/Commands/MessagingCommand.java).
@@ -81,7 +81,7 @@ There are only two things to keep in mind:
 - The ```execute(PlayerWrapper player, DataInputStream inputStream)``` method, with:
   - ```PlayerWrapper player``` as the player sending the message (**the sender**);
   - ```DataInputStream inputStream``` as the **data** sent.
-<br>
+
 As you might imagine, using this kind of system allows for **easier interactions** among platforms while using the messaging channels.
 
 ## Receiving Messages: BungeeCord

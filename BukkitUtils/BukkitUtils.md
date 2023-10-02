@@ -6,7 +6,7 @@ It supports ```String pluginName``` and ```Plugin plugin``` as parameters;
 - ```loadPlugin()```: loads a plugin;
 It supports ```String pluginName```, ```File jarFile``` and ```JavaPlugin plugin``` as parameters;
 - ```unloadPlugin(Plugin plugin)```: tries to unload a plugin (follows the same methodology of [PlugManX](https://github.com/TheBlackEntity/PlugManX)).
-<br>
+
 There are also available:
 - ```isPaper()```: returns true if the server is on [Paper](https://papermc.io/);
 - ```getMaterialValues()```: returns an array containing the result of ```Material.values()```.

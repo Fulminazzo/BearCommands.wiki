@@ -23,7 +23,7 @@ As you can see, many parameters are required:
 - ```String description```, the description of your command (later used in [HelpSubCommands](#helpsubcommand));
 - ```String usageMessage```, the usage of the command (for example /testcommand player name);
 - ```String... aliases```, all the other aliases of the command (optional).
-<br>
+
 We will look into each platform separately, but you can already tell how easier things become by having the same base for multiple systems. 
 
 | Platforms                 |
@@ -240,7 +240,7 @@ We will go through every parameter and describe it:
 - ```String usage```, the usage of the subcommand (for example /testcommand testsubcommand player);
 - ```boolean playerOnly```, whether or not the subcommand is player only allowed;
 - ```String... aliases```, all the other aliases of the subcommand (optional).
-<br>
+
 You can also omit the ```boolean playerOnly``` parameter, which will set it to false (always allowed).
 <br>
 Let's see an example of use of this class:
@@ -286,7 +286,7 @@ As you can see, three methods are required:
 - **execute**, which is called when executing the command;
 - **onTabComplete**, called when tab completing the command;
 - **getMinArguments**, that returns the minimum amount of arguments required by the command.
-<br>
+
 You can then add your **SubCommand** to its **main Command/SubCommand** by using the provided method:
 ```java
 /* ... */
@@ -303,7 +303,7 @@ As of writing this guide, **BearCommands** does **not** yet support an **automat
 - ```getExecutableSubCommands(CommandSender sender)```: returns a list of subcommands executable by the sender;
 - ```getInternalSubCommands()```: returns a list of all added subcommands;
 - ```getExecutableSubCommandsStrings(CommandSender sender)```: returns a list of names and aliases of subcommands executable by the sender (useful for tab completition). 
-<br>
+
 It is up to the developer to use them conveniently according her/his needs.
 
 ## HelpSubCommand
@@ -337,7 +337,7 @@ The constructor is very similar to a [BearSubCommand](#bearsubcommand) one, but 
   - **%command%**: the name of the main command;
   - **%subcommands%**: the amount of available subcommands;
 - ```String... aliases```, all the other aliases of the subcommand (optional).
-  <br>
+
 Its functioning is basic: the user can either specify **no arguments** or **certain arguments**.
 If some arguments are specified, the plugin will look for all other **executable SubCommands** that have a **name** or an **alias** that equals to one of the given arguments, meaning that the list will only be made of the results of this research.
 If the user has **no permission** to execute any command, then the ```noPermission``` message is shown.

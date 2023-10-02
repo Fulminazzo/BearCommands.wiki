@@ -156,7 +156,7 @@ However, if the field is of type **List** or **Map** (in general, **Iterable**),
 - Note how in this case we do not want to save the invites, therefore we use the [PreventSaving](#what-if-i-do-not-want-every-field)
 annotation to prevent it;
 - The **first constructor** will only be called if the Clan object is **newly created**, while the **second** one only when **retrieving**.
-<br>
+
 You might have also noticed that we used a **TestPlayer** class to identify the members.
 We already used this class when talking about [CustomPlayers](https://github.com/BearCommands/Fulminazzo/custom-players#BearPlayer)
 but let's check it out again:
@@ -244,7 +244,7 @@ A couple of notes before we continue:
 - the two given **constructors** are **required** and **should not be altered** (do not add any more parameter);
 - when **loading** and **dumping** a **UUID** we used the ```YamlObject.newObject()``` static methods.
 This functions will **return** the **correct YamlObject** according to the given **yamlPairs** and **object/class** given (custom ones included).
-<br>
+
 Now that we have created our **YamlObject**, we will need to **specify it** to the **plugin** in the form of a **YamlPair**.
 In the **plugin main class**, we can call the ```addAdditionalYamlPairs()``` to achieve that:
 ```java
