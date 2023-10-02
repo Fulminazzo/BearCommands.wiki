@@ -5,6 +5,7 @@
 - [Work with Enums](https://github.com/Fulminazzo/BearCommands/wiki/enums)
 - [Work with Commands](https://github.com/Fulminazzo/BearCommands/wiki/commands)
 - [Work with Custom Players](https://github.com/Fulminazzo/BearCommands/wiki/custom-players)
+- [Work with Messaging Channels](https://github.com/Fulminazzo/BearCommands/wiki/messaging-channels)
 - [Creating custom SavableObjects](https://github.com/Fulminazzo/BearCommands/wiki/savable-objects)
 - [Timers](https://github.com/Fulminazzo/BearCommands/wiki/timers)
 - **General Utils**
