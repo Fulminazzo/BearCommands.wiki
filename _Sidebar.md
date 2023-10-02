@@ -1,4 +1,4 @@
-# Basics
+# General Features
 - [Home](https://github.com/Fulminazzo/BearCommands/wiki)
 - [How to start a plugin](https://github.com/Fulminazzo/BearCommands/wiki/start-plugin)
 - [Work with Configuration Files](https://github.com/Fulminazzo/BearCommands/wiki/configuration-files)
