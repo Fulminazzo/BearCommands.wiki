@@ -55,6 +55,7 @@ public class TestPlugin extends BearPlugin<BearPlayer, BearPlayer> {
 }
 
 ```
+**NOTE:** do not forget to specify ```BearCommands``` in your ```depend``` or ```soft-depend``` section!
 As you can see, this class requires **two classes** that extend the **BearPlayer** class.
 We will look into [CustomPlayers](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Custom-Players) later in this Wiki, for now you do not have to worry about it.
 In fact, you can even skip entirely the **BearPlayer** part by using the **SimpleBearPlugin** class:
@@ -248,3 +249,24 @@ public class TestPlugin extends SimpleBearPlugin {
     }
 }
 ```
+
+## Working with dependencies
+If your plugin uses **other plugins**, you might have come across some ugly _UnknownDependencyException_ stacktraces in your console when the **required dependencies** are **nowhere** to be **found**.
+While you, the developer, know exactly that plugins to use in order to load your own, your users will not (or simply will be too lazy to read them).
+<br>
+To avoid any useless report both for you (the developer) and the end user, every **BearPlugin** class offers a ```requires()``` method, which allows to **specify the requirements** for your plugin.
+<br>
+Say your project depends on **ProjectA** (example plugin). All you have to do is specify it as a ```soft-depend```:
+```yaml
+soft-depend: [ProjectA]
+```
+and call the ```requires()``` method:
+```java
+@Override
+public void onEnable() {
+    //NOTE: it is CRUCIAL that you specify the dependencies BEFORE calling the super.onEnable() method.
+    requires("ProjectA");
+    super.onEnable();
+}
+```
+This way, when loading the plugin, if ProjectA is not found, the user will receive a **console warning** notifying them.

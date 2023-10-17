@@ -4,7 +4,7 @@ It was created to fight the inconsistencies between versions **prior 1.13** and 
 public class ParticlesUtils extends NMSUtils {
 
     /**
-     * Spawn particles in the given position making them visible only for 
+     * Spawn particles in the given position making them visible only for
      * players in a certain radius (view-distance * 16 blocks) and can see a certain player.
      * Uses #spawnParticle() to spawn.
      * @param player: the player that should be seen;
@@ -14,12 +14,32 @@ public class ParticlesUtils extends NMSUtils {
     public static void spawnParticleNearPlayer(Player player, Location location, String particleName);
 
     /**
+     * Spawn particles in the given position making them visible only for
+     * players in a certain radius (view-distance * 16 blocks) and can see a certain player.
+     * Uses #spawnParticle() to spawn.
+     * @param player: the player that should be seen;
+     * @param location: the location to spawn in;
+     * @param particleName: the name of the particle (taken from the corresponding enum field).
+     * @param showErrors: whether to display errors in console if no particle is found or not.
+     */
+    public static void spawnParticleNearPlayer(Player player, Location location, String particleName, boolean showErrors);
+
+    /**
      * Uses reflections to spawn particles for the specified player in the given location.
      * @param player: the player to spawn particles for;
      * @param location: the location to spawn in;
      * @param particleName: the name of the particle (taken from the corresponding enum field).
      */
     public static void spawnParticle(Player player, Location location, String particleName);
+
+    /**
+     * Uses reflections to spawn particles for the specified player in the given location.
+     * @param player: the player to spawn particles for;
+     * @param location: the location to spawn in;
+     * @param particleName: the name of the particle (taken from the corresponding enum field);
+     * @param showErrors: whether to display errors in console if no particle is found or not.
+     */
+    public static void spawnParticle(Player player, Location location, String particleName, boolean showErrors);
 
     /**
      * Spawns a particle of type REDSTONE_DUST for the specified player in the given location.
