@@ -25,6 +25,7 @@
 - [Placeholders](https://github.com/Fulminazzo/BearCommands/wiki/How-to-work-with-Placeholders)
 - **Bukkit Utils**
   - [ActionbarUtils](https://github.com/Fulminazzo/BearCommands/wiki/actionbarutils)
+  - [BossBar](https://github.com/Fulminazzo/BearCommands/wiki/bossbar)
   - [BukkitUtils](https://github.com/Fulminazzo/BearCommands/wiki/bukkitutils)
   - [BukkitTextComponentUtils](https://github.com/Fulminazzo/BearCommands/wiki/bukkittextcomponentutils)
   - [CommandUtils](https://github.com/Fulminazzo/BearCommands/wiki/commandutils)
