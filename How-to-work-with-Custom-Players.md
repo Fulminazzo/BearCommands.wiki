@@ -24,16 +24,17 @@ package it.fulminazzo.testplugin.Objects;
 import it.angrybear.Bukkit.BearPlugin;
 import it.angrybear.Bukkit.Objects.BearPlayer;
 import it.angrybear.Objects.Wrappers.PlayerWrapper;
+import it.fulminazzo.TestPlugin;
 import org.bukkit.OfflinePlayer;
 import org.bukkit.entity.Player;
 
 import java.io.File;
 
-public class TestPlayer extends BearPlayer {
+public class TestPlayer extends BearPlayer<TestPlugin> {
     // An example of data: not required.
     private String data;
     
-    public TestPlayer(BearPlugin<?, ?> plugin, File playersFolder, OfflinePlayer player) throws Exception {
+    public TestPlayer(TestPlugin plugin, File playersFolder, OfflinePlayer player) throws Exception {
         super(plugin, playersFolder, player);
     }
 
